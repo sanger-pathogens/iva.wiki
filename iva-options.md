@@ -49,6 +49,20 @@ debugging.
 
 ***
 
+## Miscellaneous options
+##### `-i INT` or `--max_insert INT`
+Maximum insert size (includes read length). Reads with
+inferred insert size more than the maximum will not be
+used to extend contigs. Default: 500.
+
+##### `-t INT` or `--threads INT`
+Number of threads to use. 
+More than one thread can be used when preprocessing the reads and
+when running SMALT mapping.
+Default: 1.
+
+***
+
 ## Read trimming
 ##### `--trimmomatic FILENAME`
 Provide the location of trimmomatic.jar file to enable
@@ -66,7 +80,7 @@ if `--trimmomatic` is used.
 Default: 50.
 ***
 
-## SMALT mapping
+## Advanced: SMALT mapping
 ##### `-k INT` or `--smalt_k INT`
 The kmer hash lngth used when mapping reads
 with SMALT (the `-k` option in `smalt index`.
@@ -92,7 +106,7 @@ Default: 0.5.
 
 ***
 
-## Contigs and extending
+## Advanced: contigs and extending
 ##### `--ctg_first_trim INT`
 Number of bases to trim off the end of every contig
 before extending for the first time. Only relevant
@@ -110,10 +124,6 @@ contig. Default: 5.
 
 ***
 
-## Seed generation
+## Advanced: seed generation
 Under construction
 
-***
-
-## Other options
-Under construction
