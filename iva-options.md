@@ -19,7 +19,7 @@ or:
 
 ***
 
-## Output
+## Input/Output
 ##### **`--keep_files`**
 Keep intermediate files, which could be many!
 By default, everything is deleted and the only
