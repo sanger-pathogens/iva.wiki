@@ -2,7 +2,7 @@
 
 The script `iva_qc` needs a reference genome that is used to compare
 with the assembly. It also needs read pairs, given in the same way as when
-assembliing. If you supply your own EMBL files:
+assembling. If you supply your own EMBL files:
 
     iva_qc --embl_dir /dir/of/embl/files/ -f reads_1.fq -r reads_2.fq assembly.fasta prefix_of_output_files
 
