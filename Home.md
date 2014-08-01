@@ -15,7 +15,7 @@ with a reference sequence.
 ## Assembly
 
 Assembly is run with the script `iva`.  An explanation of all
-options is here (link to be added), or
+options is [[here|IVA-options]], or
 you might want to look at the examples (link to be added)
 first.
 
