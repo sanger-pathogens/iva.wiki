@@ -24,7 +24,7 @@ including the `*.embl` files made by RATT. If you want
 these files, so that you have an annotated assembly, then either:
 
  * run `iva_qc --noclean`, which will not delete any files
- * or after running the script, you can regenerate the RATT output with
+ * or after running `iva_qc`, you can regenerate the RATT output with
     `cd out_prefix.ratt/ && bash run.sh`.
 
 All the RATT files will be in the directory `out_prefix.ratt/`. You probably want
