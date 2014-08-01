@@ -16,7 +16,7 @@ with a reference sequence.
 
 Assembly is run with the script `iva`.  An explanation of all
 options is [[here|IVA-options]], or
-you might want to look at the examples (link to be added)
+you might want to look at the [[examples|iva-examples]]
 first.
 
 
@@ -25,5 +25,8 @@ first.
 There are two scripts for QC:
 
 * `iva_qc` - compares an assembly against a reference (or
-can choose the reference from a database)
-* `iva_qc_make_db` - makes a database for use as input to `iva_qc`.
+can choose the reference from a database). There is a 
+page of [[options|iva_qc-options]] and also
+[[examples|iva_qc-examples]].
+
+* `iva_qc_make_db` - makes a database for use as input to `iva_qc`. See [[this page|iva_qc_make_db-help]] for more help.
