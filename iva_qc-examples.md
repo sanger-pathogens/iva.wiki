@@ -8,7 +8,7 @@ assembling. If you supply your own EMBL files:
 
 Alternatively, the closest reference to the input assembly can be found
 automatically (using Kraken).
-See the [[iva_qc_amke_db help page|iva_qc_make_db-help]] for instructions
+See the [[iva_qc_make_db help page|iva_qc_make_db-help]] for instructions
 for how to make a database.
 
 Once you have made the database,
