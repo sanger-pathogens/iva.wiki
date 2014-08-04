@@ -27,6 +27,9 @@ There are two scripts for QC:
 * `iva_qc` - compares an assembly against a reference (or
 can choose the reference from a database). There is a 
 page of [[options|iva_qc-options]] and also
-[[examples|iva_qc-examples]].
+[[examples|iva_qc-examples]]. The output files of `iva_qc`
+are explained [[here|iva_qc-output-files]] and the stats it makes
+are explained [[here|iva_qc-stats]].
 
 * `iva_qc_make_db` - makes a database for use as input to `iva_qc`. See [[this page|iva_qc_make_db-help]] for more help.
+
