@@ -41,6 +41,10 @@ generate a seed sequence from the reads mapped to the
 middle 500bp of the reference sequence.
 This option is incompatible with `--contigs`.
 
+##### `--max_contigs INT`
+Maximum number of contigs allowed in the assembly. No
+more seeds generated if the cutoff is reached. Default: 50.
+
 ##### `-v` or `--verbose`
 Be verbose by printing messages to stdout.
 Use up to four times for increasing verbosity.
@@ -122,8 +126,62 @@ Default: 10.
 Minimum kmer depth needed to use that kmer to extend a
 contig. Default: 5.
 
+##### `--ext_min_ratio FLOAT`
+Sets N, where kmer for extension must be at least N
+times more abundant than next most common kmer. Default: 2.
+
+##### `--ext_max_bases INT`
+Maximum number of bases to try to extend on each
+iteration. Default: 100.
+
+##### `--ext_min_clip INT`
+Set minimum number of bases of a read hanging off a 
+contig end for those bases to be used for
+extension. Default: 3.
+  
 ***
 
 ## Advanced: seed generation
-Under construction
+##### `--make_new_seeds`
+When no more contigs can be extended, generate a new
+seed. This is forced to be true when --contigs is not
+used.
+
+##### `--seed_start_length INT`
+When making a seed sequence, use the most common kmer
+of this length. Warning: it is not
+recommended to set this higher than 95.
+Default: min(median read length, 95).
+
+##### `--seed_stop_length INT`
+Stop extending seed using perfect matches from reads
+ when this length is reached. Future extensions are
+then made by treating the seed as a contig.
+Default: 0.9*max_insert.
+
+#####  `--seed_min_kmer_cov INT`
+Minimum frequency of kmer needed to be used as a
+seed. Default:25.
+
+#####  `--seed_max_kmer_cov INT`
+Maximum frequency of kmer needed to be used as a
+seed. Default: 1000000.
+
+#####  `--seed_ext_max_bases INT`
+Maximum number of bases to try to extend on each
+iteration. Default: 50.
+
+#####  `--seed_overlap_length INT`
+Number of overlapping bases needed between read and
+seed to use that read to extend.
+Default: seed_start_length.
+
+#####  `--seed_ext_min_cov INT`
+Minimum kmer depth needed to use that kmer to extend a
+seed. Default: 5.
+
+#####  `--seed_ext_min_ratio FLOAT`
+Sets N, where kmer for extension must be at least N
+times more abundant than next most common kmer.
+Default: 2.
 
