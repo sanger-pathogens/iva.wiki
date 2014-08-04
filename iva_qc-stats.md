@@ -88,7 +88,7 @@ of RATT.
 * `ratt_elements_transferred`: number of annotation elements transferred onto the assembly.
 * `ratt_elements_transferred_partially`: number of annotation elements partially transferred onto the assembly.
 * `ratt_elements_split`: number of annotation elements split into more than one new element in the assembly.
-* `ratt_parts_of_elements_not_transferred`:  TBC
+* `ratt_parts_of_elements_not_transferred`:  total parts of elements not transferred, from only those elements that were partially transferred.
 * `ratt_elements_not_transferred`: number of annotation elements that were not transferred.
 * `ratt_gene_models_to_transfer`: number of genes found in the reference EMBL files.
 * `ratt_gene_models_transferred`: number of genes transferred onto the assembly.
