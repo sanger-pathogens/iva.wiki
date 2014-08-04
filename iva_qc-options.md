@@ -67,7 +67,7 @@ Only applies if `--ref_db` is used.
 
 ##### `--ratt_config filename`
 Specify your own RATT config file, instead of the
-one that is bundled with IVA. IF you want to
+one that is bundled with IVA. If you want to
 find this file, read the description of
 this option in your terminal when running this script
 with `--help`.
