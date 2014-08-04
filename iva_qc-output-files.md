@@ -1,6 +1,9 @@
 The script `iva_qc` requires a prefix of output files.
 The following assumes that you used `out` for this prefix.
 
+***
+
+### `out.stats.*`
 The main output file is `out.stats.txt`, which is a human-redable
 tab-delimited
 list of stats and their values (one stat per line). An explanation
