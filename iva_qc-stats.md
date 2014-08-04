@@ -3,10 +3,9 @@ computed by the script `iva_qc`.
 
 
 ### Basic assembly and reference information
-The directory of the reference EMBL files is `ref_EMBL_dir` and the
-files it contains are `ref_EMBL_files`.
-The following stats are reported.
-
+* `ref_EMBL_dir`: directory of EMBL files used
+for the reference genome.
+* `ref_EMBL_files`: EMBL files in the above directory.
 * `ref_bases`: total length of the reference.
 * `ref_sequences`: number of sequences in the reference (i.e.
 number of EMBL files).
@@ -62,7 +61,37 @@ the RATT metrics listed later.
 
 
 ### GAGE metrics
-Under construction
+The following metrics are taken directly from the output
+of the GAGE analysis code. Descriptions are taken directly from the
+supplementary information of the publication.
+
+* `gage_Missing_Reference_Bases`: number of bases that did not align to any contig.
+* `gage_Missing_Assembly_Bases`: number of bases that did not align to the reference genome.
+* `gage_Missing_Assembly_Contigs`: number of contigs with no matches to the reference.
+* `gage_Duplicated_Reference_Bases`: sequences that occurred more times in the assembly than in the reference genome.
+* `gage_Compressed_Reference_Bases`:  sequences that occurred more times in the reference than in the assembly.
+* `gage_Bad_Trim`: bases at the beginning or end of contigs that did not align to the reference.
+* `gage_Avg_Idy`: computed on the one‐to‐one aligned segments, ignoring duplicated bases.
+* `gage_SNPs`: computed on the one‐to‐one aligned segments, ignoring duplicated bases.
+* `gage_Indels_<_5bp`
+* `gage_Indels_>=_5`
+* `gage_Inversions`: a switch between strands (and orientation).
+* `gage_Relocation`: connect distant segments from the same chromosome.
+* `gage_Translocation`: connect segments from different chromosomes.
+
 
 ### RATT metrics
-Under construction
+The following are taken directly from the output
+of RATT.
+
+* `ratt_elements_found`: number of annotation elements found in the reference EMBL files.
+* `ratt_elements_transferred`: number of annotation elements transferred onto the assembly.
+* `ratt_elements_transferred_partially`: number of annotation elements partially transferred onto the assembly.
+* `ratt_elements_split`: number of annotation elements split into more than one new element in the assembly.
+* `ratt_parts_of_elements_not_transferred`:  TBC
+* `ratt_elements_not_transferred`: number of annotation elements that were not transferred.
+* `ratt_gene_models_to_transfer`: number of genes found in the reference EMBL files.
+* `ratt_gene_models_transferred`: number of genes transferred onto the assembly.
+* `ratt_gene_models_transferred_partially`: number of genes partially transferred onto the assembly.
+* `ratt_exons_not_transferred_from_partial_matches`: number of exons that could not be transferred, from only those genes that were partially transferred.
+* `ratt_gene_models_not_transferred`: number of genes not transferred onto the assembly.
