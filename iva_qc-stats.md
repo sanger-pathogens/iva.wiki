@@ -51,8 +51,15 @@ reads are different from the assembled base.
 * `assembly_sum_longest_match_each_segment`: for each
 segment in the reference, we take the longest matching
 contig. The lengths of these contigs are added up.
-* `cds_assembled`, `cds_assembled_ok`: as for `ref_sequences_assembled`, but we are
+* `cds_assembled`: as for `ref_sequences_assembled`, but we are
 considering CDS sequences instead of contigs.
+* `cds_assembled_ok`: as for `ref_sequences_assembled`, but
+we are considering CDS sequences instead of contigs. Further,
+each assembled CDS must contain an open reading frame of
+length at least 90% of the CDS length. This is extremely
+stringent and you are probably better off considering
+the RATT metrics listed later.
+
 
 ### GAGE metrics
 Under construction
