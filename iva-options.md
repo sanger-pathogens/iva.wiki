@@ -86,7 +86,7 @@ Default: 50.
 
 ## Advanced: SMALT mapping
 ##### `-k INT` or `--smalt_k INT`
-The kmer hash lngth used when mapping reads
+The kmer hash length used when mapping reads
 with SMALT (the `-k` option in `smalt index`.
 Higher numbers will increase speed at the cost of reduced
 sensitivity.
