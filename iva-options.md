@@ -65,6 +65,9 @@ More than one thread can be used when preprocessing the reads and
 when running SMALT mapping.
 Default: 1.
 
+##### `--version`
+Show program's version number and exit.
+
 ***
 
 ## Read trimming
