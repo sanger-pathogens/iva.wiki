@@ -24,7 +24,7 @@ or:
 Keep intermediate files, which could be many!
 By default, everything is deleted and the only
 output files are the contigs FASTA file `contigs.fasta`
-and an a file `info.txt` that has how IVA was run and
+and a file `info.txt` that has how IVA was run and
 versions of all third-party programs it used.
 
 ##### `--contigs filename[.gz]`
