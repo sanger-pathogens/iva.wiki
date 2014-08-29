@@ -51,7 +51,8 @@ blue means everything looks OK, red means it does not.
 This is only approximate and really the best thing is to
 use ACT.
 * Contigs are shaded dark blue or red if they match
-in the reverse orientation to the reference.
+in the forward orientation to the reference, and light
+blue or red if they match in the reverse orientation.
 * The contigs heatmap has three tracks: the top two
 are black and show contig coverage on the forwards
 and reverse strands. The third track is red and shows
