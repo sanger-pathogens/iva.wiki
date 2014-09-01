@@ -54,8 +54,8 @@ use ACT.
 in the forward orientation to the reference, and light
 blue or red if they match in the reverse orientation.
 * The contigs heatmap has three tracks: the top two
-are black and show contig coverage on the forwards
-and reverse strands. The third track is red and shows
+are black and show presence and absence of contig coverage.
+The third track is red and shows
 where there was good read coverage, but not contig
 coverage, i.e. the assembler should have assembled the
 region but missed it.
