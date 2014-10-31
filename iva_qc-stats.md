@@ -11,7 +11,7 @@ for the reference genome.
 number of EMBL files).
 * `cds_number`: the number of CDSs in the reference.
 * `assembly_bases`: total length of the assembly.
-* `assembly_sequences`: number of contigs in the assembly
+* `assembly_contigs`: number of contigs in the assembly
 (i.e. number of fasta records in the input file).
 
 ### Custom metrics
