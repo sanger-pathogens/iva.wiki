@@ -90,8 +90,8 @@ SMALT
 ## Install IVA
 
     cd $HOME
-    wget https://github.com/sanger-pathogens/iva/archive/v0.9.0.tar.gz
-    tar -zxf v0.9.0.tar.gz
-    cd iva-0.9.0
+    wget https://github.com/sanger-pathogens/iva/archive/v0.10.2.tar.gz
+    tar -zxf v0.10.2.tar.gz
+    cd iva-0.10.2
     python3 setup.py test
     python3 setup.py install --prefix $HOME/python
