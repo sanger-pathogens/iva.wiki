@@ -47,9 +47,9 @@ Python 3 packages
 Fastaq
 
     cd $HOME
-    wget https://github.com/sanger-pathogens/Fastaq/archive/v1.5.0.tar.gz
-    tar -zxf v1.5.0.tar.gz
-    cd Fastaq-1.5.0
+    wget https://github.com/sanger-pathogens/Fastaq/archive/v2.0.0.tar.gz
+    tar -zxf v2.0.0.tar.gz
+    cd Fastaq-2.0.0
     python3 setup.py test
     python3 setup.py install --prefix $HOME/python
 
@@ -90,8 +90,8 @@ SMALT
 ## Install IVA
 
     cd $HOME
-    wget https://github.com/sanger-pathogens/iva/archive/v0.10.2.tar.gz
-    tar -zxf v0.10.2.tar.gz
-    cd iva-0.10.2
+    wget https://github.com/sanger-pathogens/iva/archive/v0.11.0.tar.gz
+    tar -zxf v0.11.0.tar.gz
+    cd iva-0.11.0
     python3 setup.py test
     python3 setup.py install --prefix $HOME/python
