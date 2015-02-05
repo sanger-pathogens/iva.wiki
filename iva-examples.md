@@ -18,15 +18,15 @@ You need to provide your own FASTA file of primer sequences.
 
 To turn on Trimmomatic, we need to tell IVA where the trimmomatic jar file is:
 
-    iva --trimmo /path/to/trimmomatic-0.32.jar --fr reads.fastq Output_directory
+    iva --trimmomatic /path/to/trimmomatic-0.32.jar --fr reads.fastq Output_directory
 
 To also turn on PCR primer trimming:
 
-    iva --trimmo /path/to/trimmomatic-0.32.jar --pcr_primers primers.fasta --fr reads.fastq Output_directory
+    iva --trimmomatic /path/to/trimmomatic-0.32.jar --pcr_primers primers.fasta --fr reads.fastq Output_directory
 
 If you do have your own file of Illumina adapters:
 
-    iva --trimmo /path/to/trimmomatic-0.32.jar \
+    iva --trimmomatic /path/to/trimmomatic-0.32.jar \
         --adapters adapters.fasta \
         --pcr_primers primers.fasta \
         --fr reads.fastq Output_directory
