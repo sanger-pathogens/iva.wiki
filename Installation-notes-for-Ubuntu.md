@@ -15,7 +15,6 @@ These are the only dependencies that you will need root access to install.
 However, if you do have root, then a few things described below become easier:
 * You don't need to make the changes below to use pip3 with the `--user` option
 * MUMmer and samtools can be installed with: `sudo apt-get install mummer samtools`
-* Fastaq and IVA can be installed with `python3 setup.py install` (`--prefix` not needed).
 
 From now on, we assume that you do not have root permission. 
 
@@ -26,32 +25,17 @@ it doesn't already exist.
 
     mkdir $HOME/bin
 
-Next, set up directories in which Python 3 software can be installed and update environment variables.
+We will tell `pip3` to install to your home directory with the `--user` flag.
+This makes it install scripts to the directory `$HOME/.local/bin/`.
+The `$PATH` environment variable needs updating so that the dependencies and
+scripts installed by `pip3` get found.
 
-    mkdir $HOME/bin
-    mkdir -p $HOME/python/lib/python3.4/site-packages
-    export PYTHONPATH=$HOME/python/lib/python3.4/site-packages/
-    export PATH=$PATH:$HOME/bin/:$HOME/python/bin/
+    export PATH=$PATH:$HOME/bin/:$HOME/.local/bin/
 
-You can now tell pip3 to install to your home directory with the `--user` flag.
-Also add the two `export` lines to your `~/.bashrc` file.
+You may also want to add this to your `~/.bashrc` file.
 
 
 ## Install the dependencies
-
-Python 3 packages
-
-    pip3 install --user networkx
-    pip3 install --user pysam
-
-Fastaq
-
-    cd $HOME
-    wget https://github.com/sanger-pathogens/Fastaq/archive/v2.0.0.tar.gz
-    tar -zxf v2.0.0.tar.gz
-    cd Fastaq-2.0.0
-    python3 setup.py test
-    python3 setup.py install --prefix $HOME/python
 
 KMC
 
@@ -87,11 +71,8 @@ SMALT
     tar -zxf smalt-0.7.6-bin.tar.gz
     cp -s smalt-0.7.6-bin/smalt_x86_64 smalt
 
+
+
 ## Install IVA
 
-    cd $HOME
-    wget https://github.com/sanger-pathogens/iva/archive/v0.11.0.tar.gz
-    tar -zxf v0.11.0.tar.gz
-    cd iva-0.11.0
-    python3 setup.py test
-    python3 setup.py install --prefix $HOME/python
+    pip3 install --user iva
