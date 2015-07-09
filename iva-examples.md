@@ -46,6 +46,6 @@ Use 8 threads instead of the default 1 thread:
 
     iva --threads 8 --fr reads.fastq Output_directory
 
-Increase the maximum insert size from 500bp (default) to 1000bp:
+Increase the maximum insert size from 800bp (default) to 1000bp:
 
     iva --max_insert 1000 --fr reads.fastq Output_directory
