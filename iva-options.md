@@ -57,7 +57,7 @@ debugging.
 ##### `-i INT` or `--max_insert INT`
 Maximum insert size (includes read length). Reads with
 inferred insert size more than the maximum will not be
-used to extend contigs. Default: 500.
+used to extend contigs. Default: 800.
 
 ##### `-t INT` or `--threads INT`
 Number of threads to use. 
