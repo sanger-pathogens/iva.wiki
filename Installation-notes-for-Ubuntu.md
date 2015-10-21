@@ -9,7 +9,7 @@ You will need some packages installed on your system. The commands to run are:
 
     sudo add-apt-repository "deb http://archive.ubuntu.com/ubuntu $(lsb_release -sc) universe"
     sudo apt-get update
-    sudo apt-get install python3-pip zlib1g-dev python3-numpy libncurses5-dev libncursesw5-dev
+    sudo apt-get install python3-pip zlib1g-dev libncurses5-dev libncursesw5-dev
 
 These are the only dependencies that you will need root access to install.
 However, if you do have root, then a few things described below become easier:
