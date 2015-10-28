@@ -11,6 +11,15 @@ or additionally you can provide an existing set of contigs
 to be extended. Alternatively, it can take reads together
 with a reference sequence.
 
+## Installation
+
+Please see the [IVA homepage](http://sanger-pathogens.github.io/iva/)
+for installation instructions.
+
+The installation of IVA can be tested by
+[[running an assembly on the test data set|Assembly-test-data]]
+that is included with IVA.
+
 
 ## Assembly
 
