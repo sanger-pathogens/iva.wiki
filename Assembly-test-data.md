@@ -6,7 +6,7 @@ The installation of IVA can be tested on a small HIV data set that is included w
 
 The command to run is
 
-    iva --test output_directory
+    iva --test outdir
 
 It will take a few minutes to run (use `--threads X`, where `X`>1 to speed it up).
 The output should look similar to this:
@@ -15,7 +15,7 @@ The output should look similar to this:
     Copied input test files into here: /path/to/outdir/
     Current working directory: /path/to/outdir/
     Running iva on the test data with the command:
-    /bin/iva --threads 1 --pcr_primers hiv_pcr_primers.fa -f reads_1.fq.gz -r reads_2.fq.gz output_directory
+    /bin/iva --threads 1 --pcr_primers hiv_pcr_primers.fa -f reads_1.fq.gz -r reads_2.fq.gz iva.out
     Finished running iva
     Looks OK. Final output contigs file is: /path/to/outdir/iva.out/contigs.fasta
 
@@ -28,7 +28,7 @@ The final contigs file should be in two contigs, and similar (but may not be exa
 
 You will need to have the Trimmomatic java .jar file. The command to run is
 
-    iva --test --trimmomatic /path/to/trimmomatic.jar output_directory
+    iva --test --trimmomatic /path/to/trimmomatic.jar outdir
 
 The test assembly run is the same as above, except the reads will be trimmed with Trimmomatic before assembly. This produces a better assembly, with just one contig in the final output file
 
